@@ -1,0 +1,7 @@
+{
+  "name": "Relux Gym",
+  "description": "Premium fitness brand website with modern booking and membership systems.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
